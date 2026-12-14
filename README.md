@@ -2,6 +2,12 @@
 
 # Stream Deck Shortcuts
 
+[![Elgato Marketplace Productivity Plugins rank](https://makers.sentinelite.com/badges/v1/a26342e4-07ac-4222-8735-b44989170aaa.svg?metric=rank&logo=1&marketplace=1&padding=auto&scope=category-productivity)](https://marketplace.elgato.com/product/shortcuts-a26342e4-07ac-4222-8735-b44989170aaa)
+[![Estimated Elgato Marketplace downloads](https://makers.sentinelite.com/badges/v1/a26342e4-07ac-4222-8735-b44989170aaa.svg?metric=downloads&logo=1&marketplace=0&padding=auto&label=Estimated%20Downloads)](https://marketplace.elgato.com/product/shortcuts-a26342e4-07ac-4222-8735-b44989170aaa)
+[![Latest Elgato Marketplace version](https://makers.sentinelite.com/badges/v1/a26342e4-07ac-4222-8735-b44989170aaa.svg?metric=version&logo=1&marketplace=1&padding=auto)](https://marketplace.elgato.com/product/shortcuts-a26342e4-07ac-4222-8735-b44989170aaa)
+
+[Customize your own Marketplace badges](https://makers.sentinelite.com/badges)
+
 Run the Shortcuts you already rely on from your Stream Deck—quickly, clearly, and with accessibility controls that meet you where you are.
 
 The Stream Deck's been unleashed. Infinite possibilities at the speed of light. All within touch.
